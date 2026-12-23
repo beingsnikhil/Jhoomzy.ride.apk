@@ -1,0 +1,15 @@
+{
+  "name": "jhoomzy-production",
+  "version": "1.0.0",
+  "description": "Jhoomzy Production Ride App (Rider + Captain) with Firebase Realtime Sync & Capacitor",
+  "scripts": {
+    "build": "echo 'Static production web bundle ready in www/'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
